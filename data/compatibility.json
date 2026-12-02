@@ -1,0 +1,711 @@
+{
+  "colors": {
+    "white": {
+      "label": "White",
+      "technology": "Security+ 3.0 (rolling code, Bluetooth)",
+      "frequency": "Bluetooth",
+      "years": "2025–present",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Determine-the-Color-of-the-Learn-Button-on-Your-Garage-Door-Opener",
+      "verified_on": "2026-12-02",
+      "note": "Current generation. Chamberlain's support pages list which accessories are confirmed for white; they do not publish a statement that older remotes fail, so older accessories are shown as unknown rather than as incompatible."
+    },
+    "yellow": {
+      "label": "Yellow",
+      "technology": "Security+ 2.0 (rolling code)",
+      "frequency": "310 / 315 / 390 MHz",
+      "years": "2011–2025",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Determine-the-Color-of-the-Learn-Button-on-Your-Garage-Door-Opener",
+      "verified_on": "2026-12-02",
+      "note": "Chamberlain's identification page and remote charts give 2011–2022 for the standard yellow button, plus a 2022–2025 variant with a Step Saver Set Up label. Check the colour, not the year."
+    },
+    "purple": {
+      "label": "Purple / brown",
+      "technology": "Security+ (rolling code)",
+      "frequency": "315 MHz",
+      "years": "2005–2014",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Determine-the-Color-of-the-Learn-Button-on-Your-Garage-Door-Opener",
+      "verified_on": "2026-12-02",
+      "note": "Older Security+ generation on 315 MHz. Often looks faded or brown."
+    },
+    "red-orange": {
+      "label": "Red / orange",
+      "technology": "Security+ (rolling code)",
+      "frequency": "390 MHz",
+      "years": "1997–2004",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Determine-the-Color-of-the-Learn-Button-on-Your-Garage-Door-Opener",
+      "verified_on": "2026-12-02",
+      "note": "Security+ on 390 MHz. Chamberlain's identification page gives 1997–2004; its remote chart gives 1997–2005."
+    },
+    "green": {
+      "label": "Green",
+      "technology": "Billion Code",
+      "frequency": "390 MHz",
+      "years": "1993–1997",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Determine-the-Color-of-the-Learn-Button-on-Your-Garage-Door-Opener",
+      "verified_on": "2026-12-02",
+      "note": "Billion Code, not Security+. Original accessories are no longer made, per Chamberlain. Its identification page gives 1993–1997; its remote charts give 1994–1997."
+    }
+  },
+  "records": [
+    {
+      "opener": "white",
+      "accessory": "Chamberlain CH363 3-button remote",
+      "part": "CH363",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Chamberlain lists Security+ 3.0 (white button) first among the protocols this remote supports.",
+      "source_url": "https://www.chamberlain.com/3-button-remote/p/CH363",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "Chamberlain CHU62 universal 2-button remote",
+      "part": "CHU62",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Listed by Chamberlain as supporting white learn buttons, alongside yellow, purple and red/orange.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster L992U universal 2-button remote",
+      "part": "L992U",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "The LiftMaster twin of the CHU62; Chamberlain lists white among its supported learn-button colours.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "Chamberlain CHU48 universal keypad",
+      "part": "CHU48",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Chamberlain lists it alongside the CHU62/L992U with the same compatibility list, which includes white.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster L979U universal keypad",
+      "part": "L979U",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The LiftMaster twin of the CHU48 and on LiftMaster's white-button list.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "Chamberlain CH348 MAX keypad",
+      "part": "CH348",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Listed on Chamberlain's white-button chart as a current keypad.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster 891LM single-button remote (older)",
+      "part": "891LM",
+      "accessory_type": "remote",
+      "status": "unknown",
+      "detail": "Not on LiftMaster's white-button list (it is listed for yellow). The page does not say whether it fails outright, so we do not claim it either way.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster 380UT universal remote (older, discontinued)",
+      "part": "380UT",
+      "accessory_type": "universal-remote",
+      "status": "unknown",
+      "detail": "Listed by LiftMaster for green, red/orange, purple and yellow but not white. No explicit incompatibility statement, so unknown.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "HomeLink in the car",
+      "part": null,
+      "accessory_type": "homelink",
+      "status": "works",
+      "detail": "HomeLink says Security+ 3.0 openers must be programmed from the original handheld remote, not at the opener's learn button.",
+      "source_url": "https://support.homelink.com/hc/en-us/articles/55406681155227-How-do-I-program-my-HomeLink-to-my-Security-3-0-garage-door-opener",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "HomeLink Compatibility Bridge (HOMELINK RPTRMC)",
+      "part": "HOMELINK RPTRMC",
+      "accessory_type": "homelink",
+      "status": "unknown",
+      "detail": "Chamberlain describes the bridge as for Security+ 2.0 yellow-antenna openers; no manufacturer page says what it does with white.",
+      "source_url": "https://www.chamberlain.com/homelink-compatibility-bridge/p/HOMELINK+RPTRMC",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "ratgdo smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "does-not-work",
+      "detail": "ratgdo's own FAQ states that Security+ 3.0 openers are not supported.",
+      "source_url": "https://ratcloud.llc/pages/frequently-asked-questions",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Chamberlain CH363 3-button remote",
+      "part": "CH363",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Chamberlain lists both Security+ 2.0 315 MHz and 390 MHz (yellow button) among supported protocols.",
+      "source_url": "https://www.chamberlain.com/3-button-remote/p/CH363",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Chamberlain CHU62 universal 2-button remote",
+      "part": "CHU62",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Listed by Chamberlain for yellow learn buttons.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster L992U universal 2-button remote",
+      "part": "L992U",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "The LiftMaster twin of the CHU62; yellow is on its supported list.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Chamberlain CHU48 universal keypad",
+      "part": "CHU48",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Chamberlain states it shares the CHU62/L992U compatibility list, which includes yellow.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster L979U universal keypad",
+      "part": "L979U",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "LiftMaster lists it for yellow-button openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster 891LM single-button remote",
+      "part": "891LM",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "On LiftMaster's yellow-button compatibility list.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster 380UT universal remote (discontinued)",
+      "part": "380UT",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Still supported by Chamberlain for yellow; no longer manufactured, so stock may be old or secondhand.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "HomeLink Compatibility Bridge (HOMELINK RPTRMC)",
+      "part": "HOMELINK RPTRMC",
+      "accessory_type": "homelink",
+      "status": "works-with-bridge",
+      "detail": "If in-car HomeLink cannot be programmed to a Security+ 2.0 opener (yellow button, yellow antenna, made after 2011), Chamberlain sells this bridge to convert the signal.",
+      "source_url": "https://www.chamberlain.com/homelink-compatibility-bridge/p/HOMELINK+RPTRMC",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "ratgdo smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "works",
+      "detail": "ratgdo's FAQ lists Security+ 2.0 (yellow) as supported, with exceptions for certain wall-mounted jackshaft models.",
+      "source_url": "https://ratcloud.llc/pages/frequently-asked-questions",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Chamberlain CH363 3-button remote",
+      "part": "CH363",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Chamberlain lists Security+ 315 MHz (purple/brown button) among supported protocols.",
+      "source_url": "https://www.chamberlain.com/3-button-remote/p/CH363",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Chamberlain CHU62 universal 2-button remote",
+      "part": "CHU62",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Listed by Chamberlain for purple/brown learn buttons.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "LiftMaster L992U universal 2-button remote",
+      "part": "L992U",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "The LiftMaster twin of the CHU62; purple/brown is on its supported list.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Chamberlain CHU48 universal keypad",
+      "part": "CHU48",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Chamberlain states it shares the CHU62/L992U compatibility list, which includes purple/brown.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "LiftMaster 380UT universal remote (discontinued)",
+      "part": "380UT",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "On LiftMaster's purple list and still supported by Chamberlain; no longer manufactured.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Chamberlain 953D 3-button remote (legacy)",
+      "part": "953D",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Chamberlain lists the 950D/953D/956D remotes for purple openers; they are no longer manufactured but still supported.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "ratgdo smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "works",
+      "detail": "ratgdo supports both Security+ 1.0 and 2.0; its FAQ places purple under 1.0 in two places and 2.0 in one, so check the wiring guide for your model.",
+      "source_url": "https://ratcloud.llc/pages/frequently-asked-questions",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Chamberlain CH363 3-button remote",
+      "part": "CH363",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Chamberlain lists Security+ 390 MHz (red/orange button) among supported protocols.",
+      "source_url": "https://www.chamberlain.com/3-button-remote/p/CH363",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Chamberlain CHU62 universal 2-button remote",
+      "part": "CHU62",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Listed by Chamberlain for red/orange learn buttons.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "LiftMaster L992U universal 2-button remote",
+      "part": "L992U",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "The LiftMaster twin of the CHU62; red/orange is on its supported list.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Chamberlain CHU48 universal keypad",
+      "part": "CHU48",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Chamberlain states it shares the CHU62/L992U compatibility list, which includes red/orange.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "LiftMaster 380UT universal remote (discontinued)",
+      "part": "380UT",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "On LiftMaster's red/orange list and still supported by Chamberlain; no longer manufactured.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Chamberlain 953CB 3-button remote (legacy)",
+      "part": "953CB",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Chamberlain lists the 950CB/953CB/956CB remotes for red/orange openers; original accessories are no longer available.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "ratgdo smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "works",
+      "detail": "ratgdo's FAQ associates red and orange with Security+ 1.0, which it supports; it flags some red variants, so check your model.",
+      "source_url": "https://ratcloud.llc/pages/frequently-asked-questions",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "green",
+      "accessory": "Chamberlain 853CB 3-button remote (legacy)",
+      "part": "853CB",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Chamberlain lists the 850CB/853CB/856CB remotes for green openers; original accessories are no longer available, so expect secondhand stock.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "green",
+      "accessory": "LiftMaster 380UT universal remote (discontinued)",
+      "part": "380UT",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Chamberlain's universal-remote page lists green among supported colours; no longer manufactured.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "green",
+      "accessory": "LiftMaster 374UT universal remote (discontinued)",
+      "part": "374UT",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Listed for green, red/orange, purple and yellow; it does not support DIP switches.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "green",
+      "accessory": "Chamberlain CHU62 universal 2-button remote",
+      "part": "CHU62",
+      "accessory_type": "universal-remote",
+      "status": "unknown",
+      "detail": "Conflict: Chamberlain's remote chart lists it for green, but its universal-remote page lists white, yellow, purple and red/orange only. Not published as working.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "green",
+      "accessory": "LiftMaster L992U universal 2-button remote",
+      "part": "L992U",
+      "accessory_type": "universal-remote",
+      "status": "unknown",
+      "detail": "Conflict: LiftMaster's chart lists it for green, but Chamberlain's universal-remote page omits green. Not published as working.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "green",
+      "accessory": "Chamberlain CH363 3-button remote",
+      "part": "CH363",
+      "accessory_type": "remote",
+      "status": "unknown",
+      "detail": "Chamberlain says the CH363 works with openers made after 1997; green openers are 1993–1997 and green is not among its listed protocols. No explicit statement for green.",
+      "source_url": "https://www.chamberlain.com/3-button-remote/p/CH363",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "green",
+      "accessory": "ratgdo smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "unknown",
+      "detail": "ratgdo's FAQ does not mention green or Billion Code, so we do not claim support.",
+      "source_url": "https://ratcloud.llc/pages/frequently-asked-questions",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "Chamberlain CH361 1-button MAX remote",
+      "part": "CH361",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Appears in the white-button section of Chamberlain's remote chart as a current remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "Chamberlain CH382 2-button MAX remote",
+      "part": "CH382",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Appears in the white-button section of Chamberlain's remote chart as a current remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "Chamberlain CH163 3-button Standard remote",
+      "part": "CH163",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Listed for white learn buttons on Chamberlain's chart; it is not listed under any other colour.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "Chamberlain CH161 1-button Standard remote",
+      "part": "CH161",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Listed for white learn buttons on Chamberlain's chart; it is not listed under any other colour.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "Chamberlain CH148 Standard keypad",
+      "part": "CH148",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Listed for white learn buttons on Chamberlain's chart; it is not listed under any other colour.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster L993M 3-button MAX remote",
+      "part": "L993M",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Appears in the white-button section of LiftMaster's remote chart as a current remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster L932M 2-button MAX remote",
+      "part": "L932M",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Appears in the white-button section of LiftMaster's remote chart as a current remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster L993S 3-button Standard remote",
+      "part": "L993S",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Listed for white learn buttons on LiftMaster's chart; it is not listed under any other colour.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster L991S 1-button Standard remote",
+      "part": "L991S",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Listed for white learn buttons on LiftMaster's chart; it is not listed under any other colour.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster L979M MAX keypad",
+      "part": "L979M",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Appears in the white-button section of LiftMaster's remote chart as a current keypad.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster L979S Standard keypad",
+      "part": "L979S",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Listed for white learn buttons on LiftMaster's chart; it is not listed under any other colour.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Chamberlain CH348 MAX keypad",
+      "part": "CH348",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Appears in the yellow-button section of Chamberlain's remote chart as a current keypad.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Chamberlain CH361 1-button MAX remote",
+      "part": "CH361",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Appears in the yellow-button section of Chamberlain's remote chart as a current remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Chamberlain CH382 2-button MAX remote",
+      "part": "CH382",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Appears in the yellow-button section of Chamberlain's remote chart as a current remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster L993M 3-button MAX remote",
+      "part": "L993M",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Appears in the yellow-button section of LiftMaster's remote chart as a current remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster L979M MAX keypad",
+      "part": "L979M",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Appears in the yellow-button section of LiftMaster's remote chart as a current keypad.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster 893LM 3-button remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "LiftMaster's older-remotes list marks it for yellow only; it is no longer manufactured but still supported.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster 877LM keypad (discontinued)",
+      "part": null,
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "LiftMaster's older-keypads list marks it for yellow only; it is no longer manufactured but still supported.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Chamberlain CH348 MAX keypad",
+      "part": "CH348",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Appears in the purple-button section of Chamberlain's remote chart as a current keypad.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "LiftMaster L993M 3-button MAX remote",
+      "part": "L993M",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Appears in the purple-button section of LiftMaster's remote chart as a current remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "LiftMaster 373LM 3-button remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "LiftMaster's older-remotes list marks it for purple only; it is no longer manufactured but still supported.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Chamberlain CH348 MAX keypad",
+      "part": "CH348",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Appears in the red/orange-button section of Chamberlain's remote chart as a current keypad.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "LiftMaster 973LM 3-button remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "LiftMaster's older-remotes list marks it for red/orange only; it is no longer manufactured but still supported.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "green",
+      "accessory": "Chamberlain KLIK2U universal keypad (discontinued)",
+      "part": null,
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Chamberlain's older-keypads list marks it for green as well as red/orange, purple and yellow; it is no longer manufactured.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "green",
+      "accessory": "LiftMaster 387LM universal keypad (discontinued)",
+      "part": null,
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "LiftMaster's older-keypads list marks it for green as well as red/orange, purple and yellow; it is no longer manufactured.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-02"
+    }
+  ]
+}
