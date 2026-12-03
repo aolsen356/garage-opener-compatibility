@@ -191,6 +191,10 @@ Part numbers and where to find them: [openerfit.webcytz.com/learn-button-green](
 
 The CSV has the same records, one per line.
 
+## Home Assistant and myQ
+
+[ratgdo's FAQ](https://ratcloud.llc/pages/frequently-asked-questions) (read 2026-12-03) says Home Assistant can bridge ratgdo's local control to cloud services, and that myQ continues to function with ratgdo. The same FAQ says Security+ 3.0 (white learn button) openers are not supported, so check your learn-button colour first.
+
 ## Corrections
 
 If a record is wrong or out of date, open an issue with a link to a manufacturer or vendor page that says so. Forum posts are useful leads but are not accepted as the source for a record.
