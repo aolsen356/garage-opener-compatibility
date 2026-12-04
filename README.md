@@ -22,6 +22,43 @@ The learn button is on the motor unit, usually under the light cover. Go by its 
 
 Source: [Chamberlain Group support](https://support.chamberlaingroup.com/s/article/Determine-the-Color-of-the-Learn-Button-on-Your-Garage-Door-Opener), checked 2026-12-02.
 
+## Common models and their learn button colours
+
+Search this page for the model number on your remote or keypad. These are accessory models, not opener models. A colour is listed only where a source says the model works with it; a colour left out is not necessarily incompatible (see the matrix below). Some answers carry caveats, listed under "Answers by colour".
+
+| Model | Type | Works with learn button colour |
+|---|---|---|
+| Chamberlain 853CB 3-button remote | Remote | [Green](https://openerfit.webcytz.com/learn-button-green) |
+| Chamberlain 953CB 3-button remote | Remote | [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
+| Chamberlain 953D 3-button remote | Remote | [Purple / brown](https://openerfit.webcytz.com/learn-button-purple) |
+| Chamberlain CH161 1-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
+| Chamberlain CH163 3-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
+| Chamberlain CH361 1-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| Chamberlain CH363 3-button remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
+| Chamberlain CH382 2-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| LiftMaster 373LM 3-button remote | Remote | [Purple / brown](https://openerfit.webcytz.com/learn-button-purple) |
+| LiftMaster 891LM single-button remote | Remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| LiftMaster 893LM 3-button remote | Remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| LiftMaster 973LM 3-button remote | Remote | [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
+| LiftMaster L932M 2-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
+| LiftMaster L991S 1-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
+| LiftMaster L993M 3-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple) |
+| LiftMaster L993S 3-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
+| Chamberlain CH148 Standard keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white) |
+| Chamberlain CH348 MAX keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
+| Chamberlain CHU48 universal keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
+| Chamberlain KLIK2U universal keypad | Keypad | [Green](https://openerfit.webcytz.com/learn-button-green) |
+| LiftMaster 387LM universal keypad | Keypad | [Green](https://openerfit.webcytz.com/learn-button-green) |
+| LiftMaster 877LM keypad | Keypad | [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| LiftMaster L979M MAX keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| LiftMaster L979S Standard keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white) |
+| LiftMaster L979U universal keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| Chamberlain CHU62 universal 2-button remote | Universal remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
+| LiftMaster 374UT universal remote | Universal remote | [Green](https://openerfit.webcytz.com/learn-button-green) |
+| LiftMaster 380UT universal remote | Universal remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange), [Green](https://openerfit.webcytz.com/learn-button-green) |
+| LiftMaster L992U universal 2-button remote | Universal remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
+| ratgdo smart controller | Smart controller | [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
+
 ## The matrix
 
 ✅ Works · 🔌 Works with a bridge · ❓ Unknown · ❌ Does not work · blank = not checked
