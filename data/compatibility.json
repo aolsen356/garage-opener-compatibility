@@ -706,6 +706,206 @@
       "detail": "LiftMaster's older-keypads list marks it for green as well as red/orange, purple and yellow; it is no longer manufactured.",
       "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
       "verified_on": "2026-12-02"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Chamberlain CH361 1-button MAX remote",
+      "part": "CH361",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The Chamberlain product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.chamberlain.com/1-button-remote/p/CH361",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Chamberlain CH361 1-button MAX remote",
+      "part": "CH361",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The Chamberlain product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.chamberlain.com/1-button-remote/p/CH361",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Chamberlain CH382 2-button MAX remote",
+      "part": "CH382",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The Chamberlain product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.chamberlain.com/keychain-remote/p/CH382",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Chamberlain CH382 2-button MAX remote",
+      "part": "CH382",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The Chamberlain product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.chamberlain.com/keychain-remote/p/CH382",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster L932M 2-button MAX remote",
+      "part": "L932M",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the yellow (Security+ 2.0) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-2-button-keychain-remote/p/L932M",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "purple",
+      "accessory": "LiftMaster L932M 2-button MAX remote",
+      "part": "L932M",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-2-button-keychain-remote/p/L932M",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "LiftMaster L932M 2-button MAX remote",
+      "part": "L932M",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-2-button-keychain-remote/p/L932M",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "purple",
+      "accessory": "LiftMaster L979M MAX keypad",
+      "part": "L979M",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-keypad/p/L979M",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "LiftMaster L979M MAX keypad",
+      "part": "L979M",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-keypad/p/L979M",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "purple",
+      "accessory": "LiftMaster L979U universal keypad",
+      "part": "L979U",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-keypad-universal/p/L979U",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "LiftMaster L979U universal keypad",
+      "part": "L979U",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-keypad-universal/p/L979U",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "LiftMaster L993M 3-button MAX remote",
+      "part": "L993M",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-3-button-remote/p/L993M",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "white",
+      "accessory": "LiftMaster L993LT 3-button learning remote",
+      "part": "L993LT",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the white (Security+ 3.0) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster L993LT 3-button learning remote",
+      "part": "L993LT",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the yellow (Security+ 2.0) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "purple",
+      "accessory": "LiftMaster L993LT 3-button learning remote",
+      "part": "L993LT",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "LiftMaster L993LT 3-button learning remote",
+      "part": "L993LT",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "white",
+      "accessory": "Chamberlain myQ Smart Garage video keypad",
+      "part": "MYQ-K40TXXW",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The Chamberlain product page lists the white (Security+ 3.0) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Chamberlain myQ Smart Garage video keypad",
+      "part": "MYQ-K40TXXW",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The Chamberlain product page lists the yellow (Security+ 2.0) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Chamberlain myQ Smart Garage video keypad",
+      "part": "MYQ-K40TXXW",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The Chamberlain product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW",
+      "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Chamberlain myQ Smart Garage video keypad",
+      "part": "MYQ-K40TXXW",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The Chamberlain product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications.",
+      "source_url": "https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW",
+      "verified_on": "2026-12-06"
     }
   ]
 }

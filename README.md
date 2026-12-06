@@ -4,7 +4,7 @@
 
 Every answer has a source and the date it was checked. "Unknown" is a published answer: it means no manufacturer statement was found, and it is not a hidden "no".
 
-- 66 records, last checked **2026-12-02**
+- 86 records, last checked **2026-12-06**
 - Data: [`data/compatibility.json`](data/compatibility.json) · [`data/compatibility.csv`](data/compatibility.csv) (CC BY 4.0)
 - Browsable version with exact part numbers: [openerfit.webcytz.com](https://openerfit.webcytz.com/)
 
@@ -33,26 +33,28 @@ Search this page for the model number on your remote or keypad. These are access
 | Chamberlain 953D 3-button remote | Remote | [Purple / brown](https://openerfit.webcytz.com/learn-button-purple) |
 | Chamberlain CH161 1-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
 | Chamberlain CH163 3-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
-| Chamberlain CH361 1-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| Chamberlain CH361 1-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | Chamberlain CH363 3-button remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
-| Chamberlain CH382 2-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| Chamberlain CH382 2-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | LiftMaster 373LM 3-button remote | Remote | [Purple / brown](https://openerfit.webcytz.com/learn-button-purple) |
 | LiftMaster 891LM single-button remote | Remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
 | LiftMaster 893LM 3-button remote | Remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
 | LiftMaster 973LM 3-button remote | Remote | [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
-| LiftMaster L932M 2-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
+| LiftMaster L932M 2-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | LiftMaster L991S 1-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
-| LiftMaster L993M 3-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple) |
+| LiftMaster L993LT 3-button learning remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
+| LiftMaster L993M 3-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | LiftMaster L993S 3-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
 | Chamberlain CH148 Standard keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white) |
 | Chamberlain CH348 MAX keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | Chamberlain CHU48 universal keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | Chamberlain KLIK2U universal keypad | Keypad | [Green](https://openerfit.webcytz.com/learn-button-green) |
+| Chamberlain myQ Smart Garage video keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | LiftMaster 387LM universal keypad | Keypad | [Green](https://openerfit.webcytz.com/learn-button-green) |
 | LiftMaster 877LM keypad | Keypad | [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
-| LiftMaster L979M MAX keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| LiftMaster L979M MAX keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | LiftMaster L979S Standard keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white) |
-| LiftMaster L979U universal keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| LiftMaster L979U universal keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | Chamberlain CHU62 universal 2-button remote | Universal remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | LiftMaster 374UT universal remote | Universal remote | [Green](https://openerfit.webcytz.com/learn-button-green) |
 | LiftMaster 380UT universal remote | Universal remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange), [Green](https://openerfit.webcytz.com/learn-button-green) |
@@ -70,26 +72,28 @@ Search this page for the model number on your remote or keypad. These are access
 | Chamberlain 953D 3-button remote | Remote |  |  | ✅ |  |  |
 | Chamberlain CH161 1-button Standard remote | Remote | ✅ |  |  |  |  |
 | Chamberlain CH163 3-button Standard remote | Remote | ✅ |  |  |  |  |
-| Chamberlain CH361 1-button MAX remote | Remote | ✅ | ✅ |  |  |  |
+| Chamberlain CH361 1-button MAX remote | Remote | ✅ | ✅ | ✅ | ✅ |  |
 | Chamberlain CH363 3-button remote | Remote | ✅ | ✅ | ✅ | ✅ | ❓ |
-| Chamberlain CH382 2-button MAX remote | Remote | ✅ | ✅ |  |  |  |
+| Chamberlain CH382 2-button MAX remote | Remote | ✅ | ✅ | ✅ | ✅ |  |
 | LiftMaster 373LM 3-button remote | Remote |  |  | ✅ |  |  |
 | LiftMaster 891LM single-button remote | Remote | ❓ | ✅ |  |  |  |
 | LiftMaster 893LM 3-button remote | Remote |  | ✅ |  |  |  |
 | LiftMaster 973LM 3-button remote | Remote |  |  |  | ✅ |  |
-| LiftMaster L932M 2-button MAX remote | Remote | ✅ |  |  |  |  |
+| LiftMaster L932M 2-button MAX remote | Remote | ✅ | ✅ | ✅ | ✅ |  |
 | LiftMaster L991S 1-button Standard remote | Remote | ✅ |  |  |  |  |
-| LiftMaster L993M 3-button MAX remote | Remote | ✅ | ✅ | ✅ |  |  |
+| LiftMaster L993LT 3-button learning remote | Remote | ✅ | ✅ | ✅ | ✅ |  |
+| LiftMaster L993M 3-button MAX remote | Remote | ✅ | ✅ | ✅ | ✅ |  |
 | LiftMaster L993S 3-button Standard remote | Remote | ✅ |  |  |  |  |
 | Chamberlain CH148 Standard keypad | Keypad | ✅ |  |  |  |  |
 | Chamberlain CH348 MAX keypad | Keypad | ✅ | ✅ | ✅ | ✅ |  |
 | Chamberlain CHU48 universal keypad | Keypad | ✅ | ✅ | ✅ | ✅ |  |
 | Chamberlain KLIK2U universal keypad | Keypad |  |  |  |  | ✅ |
+| Chamberlain myQ Smart Garage video keypad | Keypad | ✅ | ✅ | ✅ | ✅ |  |
 | LiftMaster 387LM universal keypad | Keypad |  |  |  |  | ✅ |
 | LiftMaster 877LM keypad | Keypad |  | ✅ |  |  |  |
-| LiftMaster L979M MAX keypad | Keypad | ✅ | ✅ |  |  |  |
+| LiftMaster L979M MAX keypad | Keypad | ✅ | ✅ | ✅ | ✅ |  |
 | LiftMaster L979S Standard keypad | Keypad | ✅ |  |  |  |  |
-| LiftMaster L979U universal keypad | Keypad | ✅ | ✅ |  |  |  |
+| LiftMaster L979U universal keypad | Keypad | ✅ | ✅ | ✅ | ✅ |  |
 | Chamberlain CHU62 universal 2-button remote | Universal remote | ✅ | ✅ | ✅ | ✅ | ❓ |
 | LiftMaster 374UT universal remote | Universal remote |  |  |  |  | ✅ |
 | LiftMaster 380UT universal remote | Universal remote | ❓ | ✅ | ✅ | ✅ | ✅ |
@@ -124,6 +128,8 @@ Current generation. Chamberlain's support pages list which accessories are confi
 | LiftMaster L991S 1-button Standard remote | ✅ Works | Listed for white learn buttons on LiftMaster's chart; it is not listed under any other colour. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
 | LiftMaster L979M MAX keypad | ✅ Works | Appears in the white-button section of LiftMaster's remote chart as a current keypad. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
 | LiftMaster L979S Standard keypad | ✅ Works | Listed for white learn buttons on LiftMaster's chart; it is not listed under any other colour. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
+| LiftMaster L993LT 3-button learning remote | ✅ Works | The LiftMaster product page lists the white (Security+ 3.0) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT), 2026-12-06 |
+| Chamberlain myQ Smart Garage video keypad | ✅ Works | The Chamberlain product page lists the white (Security+ 3.0) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW), 2026-12-06 |
 | LiftMaster 891LM single-button remote (older) | ❓ Unknown | Not on LiftMaster's white-button list (it is listed for yellow). The page does not say whether it fails outright, so we do not claim it either way. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
 | LiftMaster 380UT universal remote (older, discontinued) | ❓ Unknown | Listed by LiftMaster for green, red/orange, purple and yellow but not white. No explicit incompatibility statement, so unknown. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
 | HomeLink Compatibility Bridge (HOMELINK RPTRMC) | ❓ Unknown | Chamberlain describes the bridge as for Security+ 2.0 yellow-antenna openers; no manufacturer page says what it does with white. | [chamberlain.com](https://www.chamberlain.com/homelink-compatibility-bridge/p/HOMELINK+RPTRMC), 2026-12-02 |
@@ -152,6 +158,9 @@ Chamberlain's identification page and remote charts give 2011–2022 for the sta
 | LiftMaster L979M MAX keypad | ✅ Works | Appears in the yellow-button section of LiftMaster's remote chart as a current keypad. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
 | LiftMaster 893LM 3-button remote (discontinued) | ✅ Works | LiftMaster's older-remotes list marks it for yellow only; it is no longer manufactured but still supported. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
 | LiftMaster 877LM keypad (discontinued) | ✅ Works | LiftMaster's older-keypads list marks it for yellow only; it is no longer manufactured but still supported. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
+| LiftMaster L932M 2-button MAX remote | ✅ Works | The LiftMaster product page lists the yellow (Security+ 2.0) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-2-button-keychain-remote/p/L932M), 2026-12-06 |
+| LiftMaster L993LT 3-button learning remote | ✅ Works | The LiftMaster product page lists the yellow (Security+ 2.0) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT), 2026-12-06 |
+| Chamberlain myQ Smart Garage video keypad | ✅ Works | The Chamberlain product page lists the yellow (Security+ 2.0) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW), 2026-12-06 |
 | HomeLink Compatibility Bridge (HOMELINK RPTRMC) | 🔌 Works with a bridge | If in-car HomeLink cannot be programmed to a Security+ 2.0 opener (yellow button, yellow antenna, made after 2011), Chamberlain sells this bridge to convert the signal. | [chamberlain.com](https://www.chamberlain.com/homelink-compatibility-bridge/p/HOMELINK+RPTRMC), 2026-12-02 |
 
 Part numbers and where to find them: [openerfit.webcytz.com/learn-button-yellow](https://openerfit.webcytz.com/learn-button-yellow)
@@ -172,6 +181,13 @@ Older Security+ generation on 315 MHz. Often looks faded or brown.
 | Chamberlain CH348 MAX keypad | ✅ Works | Appears in the purple-button section of Chamberlain's remote chart as a current keypad. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828), 2026-12-02 |
 | LiftMaster L993M 3-button MAX remote | ✅ Works | Appears in the purple-button section of LiftMaster's remote chart as a current remote. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
 | LiftMaster 373LM 3-button remote (discontinued) | ✅ Works | LiftMaster's older-remotes list marks it for purple only; it is no longer manufactured but still supported. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
+| Chamberlain CH361 1-button MAX remote | ✅ Works | The Chamberlain product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/1-button-remote/p/CH361), 2026-12-06 |
+| Chamberlain CH382 2-button MAX remote | ✅ Works | The Chamberlain product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/keychain-remote/p/CH382), 2026-12-06 |
+| LiftMaster L932M 2-button MAX remote | ✅ Works | The LiftMaster product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-2-button-keychain-remote/p/L932M), 2026-12-06 |
+| LiftMaster L979M MAX keypad | ✅ Works | The LiftMaster product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-keypad/p/L979M), 2026-12-06 |
+| LiftMaster L979U universal keypad | ✅ Works | The LiftMaster product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-keypad-universal/p/L979U), 2026-12-06 |
+| LiftMaster L993LT 3-button learning remote | ✅ Works | The LiftMaster product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT), 2026-12-06 |
+| Chamberlain myQ Smart Garage video keypad | ✅ Works | The Chamberlain product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW), 2026-12-06 |
 
 Part numbers and where to find them: [openerfit.webcytz.com/learn-button-purple](https://openerfit.webcytz.com/learn-button-purple)
 
@@ -190,6 +206,14 @@ Security+ on 390 MHz. Chamberlain's identification page gives 1997–2004; its r
 | ratgdo smart controller | ✅ Works | ratgdo's FAQ associates red and orange with Security+ 1.0, which it supports; it flags some red variants, so check your model. | [ratcloud.llc](https://ratcloud.llc/pages/frequently-asked-questions), 2026-12-02 |
 | Chamberlain CH348 MAX keypad | ✅ Works | Appears in the red/orange-button section of Chamberlain's remote chart as a current keypad. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828), 2026-12-02 |
 | LiftMaster 973LM 3-button remote (discontinued) | ✅ Works | LiftMaster's older-remotes list marks it for red/orange only; it is no longer manufactured but still supported. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
+| Chamberlain CH361 1-button MAX remote | ✅ Works | The Chamberlain product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/1-button-remote/p/CH361), 2026-12-06 |
+| Chamberlain CH382 2-button MAX remote | ✅ Works | The Chamberlain product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/keychain-remote/p/CH382), 2026-12-06 |
+| LiftMaster L932M 2-button MAX remote | ✅ Works | The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-2-button-keychain-remote/p/L932M), 2026-12-06 |
+| LiftMaster L979M MAX keypad | ✅ Works | The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-keypad/p/L979M), 2026-12-06 |
+| LiftMaster L979U universal keypad | ✅ Works | The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-keypad-universal/p/L979U), 2026-12-06 |
+| LiftMaster L993M 3-button MAX remote | ✅ Works | The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-3-button-remote/p/L993M), 2026-12-06 |
+| LiftMaster L993LT 3-button learning remote | ✅ Works | The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT), 2026-12-06 |
+| Chamberlain myQ Smart Garage video keypad | ✅ Works | The Chamberlain product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW), 2026-12-06 |
 
 Part numbers and where to find them: [openerfit.webcytz.com/learn-button-red-orange](https://openerfit.webcytz.com/learn-button-red-orange)
 
