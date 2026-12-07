@@ -1,0 +1,6 @@
+opener,accessory,part,accessory_type,status,detail,source_url,verified_on
+white,ratgdo smart controller,,smart-controller,does-not-work,ratgdo's own FAQ states that Security+ 3.0 openers are not supported.,https://ratcloud.llc/pages/frequently-asked-questions,2026-12-02
+yellow,ratgdo smart controller,,smart-controller,works,"ratgdo's FAQ lists Security+ 2.0 (yellow) as supported, with exceptions for certain wall-mounted jackshaft models.",https://ratcloud.llc/pages/frequently-asked-questions,2026-12-02
+purple,ratgdo smart controller,,smart-controller,works,"ratgdo supports both Security+ 1.0 and 2.0; its FAQ places purple under 1.0 in two places and 2.0 in one, so check the wiring guide for your model.",https://ratcloud.llc/pages/frequently-asked-questions,2026-12-02
+red-orange,ratgdo smart controller,,smart-controller,works,"ratgdo's FAQ associates red and orange with Security+ 1.0, which it supports; it flags some red variants, so check your model.",https://ratcloud.llc/pages/frequently-asked-questions,2026-12-02
+green,ratgdo smart controller,,smart-controller,unknown,"ratgdo's FAQ does not mention green or Billion Code, so we do not claim support.",https://ratcloud.llc/pages/frequently-asked-questions,2026-12-02

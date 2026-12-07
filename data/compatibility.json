@@ -906,6 +906,186 @@
       "detail": "The Chamberlain product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications.",
       "source_url": "https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW",
       "verified_on": "2026-12-06"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster 893MAX 3-button visor remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Chamberlain 953EV 3-button remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "No longer made; Chamberlain's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "LiftMaster 877MAX wireless keypad (discontinued)",
+      "part": null,
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "purple",
+      "accessory": "LiftMaster 893MAX 3-button visor remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Chamberlain 953EV 3-button remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "No longer made; Chamberlain's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "purple",
+      "accessory": "LiftMaster 877MAX wireless keypad (discontinued)",
+      "part": null,
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "LiftMaster 893MAX 3-button visor remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Chamberlain 953EV 3-button remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "No longer made; Chamberlain's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "LiftMaster 877MAX wireless keypad (discontinued)",
+      "part": null,
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "green",
+      "accessory": "LiftMaster 893MAX 3-button visor remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "green",
+      "accessory": "Chamberlain 953EV 3-button remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "No longer made; Chamberlain's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "green",
+      "accessory": "LiftMaster 877MAX wireless keypad (discontinued)",
+      "part": null,
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Chamberlain 953ESTD 3-button remote (discontinued)",
+      "part": null,
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "No longer made; Chamberlain's chart lists it for yellow only, unlike the similarly numbered 953EV.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "white",
+      "accessory": "Konnected GDO blaQ smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "does-not-work",
+      "detail": "Konnected says it has no garage door product compatible with Security+ 3.0 openers.",
+      "source_url": "https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Konnected GDO blaQ smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "works",
+      "detail": "Konnected supports Security+ 2.0 over the wired serial terminal; it notes some openers sold in Australia, New Zealand and Europe lack that terminal.",
+      "source_url": "https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Konnected GDO blaQ smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "works",
+      "detail": "Konnected identifies this button colour as original Security+ and says the blaQ works with Security+ openers.",
+      "source_url": "https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Konnected GDO blaQ smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "works",
+      "detail": "Konnected identifies this button colour as original Security+ and says the blaQ works with Security+ openers.",
+      "source_url": "https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with",
+      "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "white",
+      "accessory": "Meross smart garage opener (remote or wall-control modification)",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "works-with-bridge",
+      "detail": "Not plug-and-play: Meross describes soldering wires to a door remote or wall control, which it then triggers; a sensor kit is also needed and some wall controls are not compatible.",
+      "source_url": "https://www.meross.com/en-gc/FAQ/787.html",
+      "verified_on": "2026-12-07"
     }
   ]
 }

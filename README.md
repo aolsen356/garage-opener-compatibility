@@ -1,12 +1,28 @@
 # Garage door opener compatibility, by learn-button colour
 
-**What works with my Chamberlain, LiftMaster or Craftsman garage door opener?** Remotes, keypads, HomeLink and smart controllers (ratgdo), checked against manufacturer and vendor pages. This includes **Security+ 3.0, the white learn button**, where most older accessories and third-party controllers do not work yet.
+**What works with my Chamberlain, LiftMaster or Craftsman garage door opener?** Remotes, keypads, HomeLink and smart controllers (ratgdo, Konnected, Meross), checked against manufacturer and vendor pages. This includes **Security+ 3.0, the white learn button**, where ratgdo and Konnected controllers do not work and several older accessories are unconfirmed.
 
 Every answer has a source and the date it was checked. "Unknown" is a published answer: it means no manufacturer statement was found, and it is not a hidden "no".
 
-- 86 records, last checked **2026-12-06**
+- 104 records, last checked **2026-12-07**
 - Data: [`data/compatibility.json`](data/compatibility.json) · [`data/compatibility.csv`](data/compatibility.csv) (CC BY 4.0)
 - Browsable version with exact part numbers: [openerfit.webcytz.com](https://openerfit.webcytz.com/)
+
+## What this project is for
+
+A garage door remote, keypad or smart controller that does not match your opener will not work, and the answer is scattered across manufacturer charts, product pages and vendor FAQs. This project collects those statements in one place, by learn-button colour, with the source and check date beside each answer. It covers openers identified by the five Chamberlain-family colours below (Chamberlain, LiftMaster and many Craftsman units). Genie, Overhead Door and other opener brands are not covered yet.
+
+## What is in this repository
+
+| Path | Contents |
+|---|---|
+| `README.md` | The answers, readable on this page |
+| [`data/`](data/) | The dataset as JSON and CSV |
+| [`data-raw/`](data-raw/) | The same records grouped by publisher, plus [a list of every source page](data-raw/sources.csv) |
+
+## Links to the site, and the `/go/` buy links
+
+Links in this README go either to the cited source or to a page on [openerfit.webcytz.com](https://openerfit.webcytz.com/), the companion site run by this project. On the site, some parts have a "buy" button whose address starts with `/go/`, for example `/go/ch363`. That address redirects to an Amazon search for the part number using this project's affiliate tag, so the project may earn a commission on a qualifying purchase. The site counts those clicks. Answers marked unknown or does not work get no buy button, and you never need to use one to read an answer.
 
 ## Find your learn button
 
@@ -31,6 +47,8 @@ Search this page for the model number on your remote or keypad. These are access
 | Chamberlain 853CB 3-button remote | Remote | [Green](https://openerfit.webcytz.com/learn-button-green) |
 | Chamberlain 953CB 3-button remote | Remote | [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | Chamberlain 953D 3-button remote | Remote | [Purple / brown](https://openerfit.webcytz.com/learn-button-purple) |
+| Chamberlain 953ESTD 3-button remote | Remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| Chamberlain 953EV 3-button remote | Remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange), [Green](https://openerfit.webcytz.com/learn-button-green) |
 | Chamberlain CH161 1-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
 | Chamberlain CH163 3-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
 | Chamberlain CH361 1-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
@@ -39,6 +57,7 @@ Search this page for the model number on your remote or keypad. These are access
 | LiftMaster 373LM 3-button remote | Remote | [Purple / brown](https://openerfit.webcytz.com/learn-button-purple) |
 | LiftMaster 891LM single-button remote | Remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
 | LiftMaster 893LM 3-button remote | Remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| LiftMaster 893MAX 3-button visor remote | Remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange), [Green](https://openerfit.webcytz.com/learn-button-green) |
 | LiftMaster 973LM 3-button remote | Remote | [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | LiftMaster L932M 2-button MAX remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | LiftMaster L991S 1-button Standard remote | Remote | [White](https://openerfit.webcytz.com/learn-button-white) |
@@ -52,6 +71,7 @@ Search this page for the model number on your remote or keypad. These are access
 | Chamberlain myQ Smart Garage video keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | LiftMaster 387LM universal keypad | Keypad | [Green](https://openerfit.webcytz.com/learn-button-green) |
 | LiftMaster 877LM keypad | Keypad | [Yellow](https://openerfit.webcytz.com/learn-button-yellow) |
+| LiftMaster 877MAX wireless keypad | Keypad | [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange), [Green](https://openerfit.webcytz.com/learn-button-green) |
 | LiftMaster L979M MAX keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | LiftMaster L979S Standard keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white) |
 | LiftMaster L979U universal keypad | Keypad | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
@@ -59,6 +79,7 @@ Search this page for the model number on your remote or keypad. These are access
 | LiftMaster 374UT universal remote | Universal remote | [Green](https://openerfit.webcytz.com/learn-button-green) |
 | LiftMaster 380UT universal remote | Universal remote | [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange), [Green](https://openerfit.webcytz.com/learn-button-green) |
 | LiftMaster L992U universal 2-button remote | Universal remote | [White](https://openerfit.webcytz.com/learn-button-white), [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
+| Konnected GDO blaQ smart controller | Smart controller | [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 | ratgdo smart controller | Smart controller | [Yellow](https://openerfit.webcytz.com/learn-button-yellow), [Purple / brown](https://openerfit.webcytz.com/learn-button-purple), [Red / orange](https://openerfit.webcytz.com/learn-button-red-orange) |
 
 ## The matrix
@@ -70,6 +91,8 @@ Search this page for the model number on your remote or keypad. These are access
 | Chamberlain 853CB 3-button remote | Remote |  |  |  |  | ✅ |
 | Chamberlain 953CB 3-button remote | Remote |  |  |  | ✅ |  |
 | Chamberlain 953D 3-button remote | Remote |  |  | ✅ |  |  |
+| Chamberlain 953ESTD 3-button remote | Remote |  | ✅ |  |  |  |
+| Chamberlain 953EV 3-button remote | Remote |  | ✅ | ✅ | ✅ | ✅ |
 | Chamberlain CH161 1-button Standard remote | Remote | ✅ |  |  |  |  |
 | Chamberlain CH163 3-button Standard remote | Remote | ✅ |  |  |  |  |
 | Chamberlain CH361 1-button MAX remote | Remote | ✅ | ✅ | ✅ | ✅ |  |
@@ -78,6 +101,7 @@ Search this page for the model number on your remote or keypad. These are access
 | LiftMaster 373LM 3-button remote | Remote |  |  | ✅ |  |  |
 | LiftMaster 891LM single-button remote | Remote | ❓ | ✅ |  |  |  |
 | LiftMaster 893LM 3-button remote | Remote |  | ✅ |  |  |  |
+| LiftMaster 893MAX 3-button visor remote | Remote |  | ✅ | ✅ | ✅ | ✅ |
 | LiftMaster 973LM 3-button remote | Remote |  |  |  | ✅ |  |
 | LiftMaster L932M 2-button MAX remote | Remote | ✅ | ✅ | ✅ | ✅ |  |
 | LiftMaster L991S 1-button Standard remote | Remote | ✅ |  |  |  |  |
@@ -91,6 +115,7 @@ Search this page for the model number on your remote or keypad. These are access
 | Chamberlain myQ Smart Garage video keypad | Keypad | ✅ | ✅ | ✅ | ✅ |  |
 | LiftMaster 387LM universal keypad | Keypad |  |  |  |  | ✅ |
 | LiftMaster 877LM keypad | Keypad |  | ✅ |  |  |  |
+| LiftMaster 877MAX wireless keypad | Keypad |  | ✅ | ✅ | ✅ | ✅ |
 | LiftMaster L979M MAX keypad | Keypad | ✅ | ✅ | ✅ | ✅ |  |
 | LiftMaster L979S Standard keypad | Keypad | ✅ |  |  |  |  |
 | LiftMaster L979U universal keypad | Keypad | ✅ | ✅ | ✅ | ✅ |  |
@@ -100,6 +125,8 @@ Search this page for the model number on your remote or keypad. These are access
 | LiftMaster L992U universal 2-button remote | Universal remote | ✅ | ✅ | ✅ | ✅ | ❓ |
 | HomeLink Compatibility Bridge (HOMELINK RPTRMC) | HomeLink | ❓ | 🔌 |  |  |  |
 | HomeLink in the car | HomeLink | ✅ |  |  |  |  |
+| Konnected GDO blaQ smart controller | Smart controller | ❌ | ✅ | ✅ | ✅ |  |
+| Meross smart garage opener (remote or wall-control modification) | Smart controller | 🔌 |  |  |  |  |
 | ratgdo smart controller | Smart controller | ❌ | ✅ | ✅ | ✅ | ❓ |
 
 ## Answers by colour, with sources
@@ -130,10 +157,12 @@ Current generation. Chamberlain's support pages list which accessories are confi
 | LiftMaster L979S Standard keypad | ✅ Works | Listed for white learn buttons on LiftMaster's chart; it is not listed under any other colour. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
 | LiftMaster L993LT 3-button learning remote | ✅ Works | The LiftMaster product page lists the white (Security+ 3.0) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT), 2026-12-06 |
 | Chamberlain myQ Smart Garage video keypad | ✅ Works | The Chamberlain product page lists the white (Security+ 3.0) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW), 2026-12-06 |
+| Meross smart garage opener (remote or wall-control modification) | 🔌 Works with a bridge | Not plug-and-play: Meross describes soldering wires to a door remote or wall control, which it then triggers; a sensor kit is also needed and some wall controls are not compatible. | [meross.com](https://www.meross.com/en-gc/FAQ/787.html), 2026-12-07 |
 | LiftMaster 891LM single-button remote (older) | ❓ Unknown | Not on LiftMaster's white-button list (it is listed for yellow). The page does not say whether it fails outright, so we do not claim it either way. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
 | LiftMaster 380UT universal remote (older, discontinued) | ❓ Unknown | Listed by LiftMaster for green, red/orange, purple and yellow but not white. No explicit incompatibility statement, so unknown. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
 | HomeLink Compatibility Bridge (HOMELINK RPTRMC) | ❓ Unknown | Chamberlain describes the bridge as for Security+ 2.0 yellow-antenna openers; no manufacturer page says what it does with white. | [chamberlain.com](https://www.chamberlain.com/homelink-compatibility-bridge/p/HOMELINK+RPTRMC), 2026-12-02 |
 | ratgdo smart controller | ❌ Does not work | ratgdo's own FAQ states that Security+ 3.0 openers are not supported. | [ratcloud.llc](https://ratcloud.llc/pages/frequently-asked-questions), 2026-12-02 |
+| Konnected GDO blaQ smart controller | ❌ Does not work | Konnected says it has no garage door product compatible with Security+ 3.0 openers. | [support.konnected.io](https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with), 2026-12-07 |
 
 Part numbers and where to find them: [openerfit.webcytz.com/learn-button-white](https://openerfit.webcytz.com/learn-button-white)
 
@@ -161,6 +190,11 @@ Chamberlain's identification page and remote charts give 2011–2022 for the sta
 | LiftMaster L932M 2-button MAX remote | ✅ Works | The LiftMaster product page lists the yellow (Security+ 2.0) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-2-button-keychain-remote/p/L932M), 2026-12-06 |
 | LiftMaster L993LT 3-button learning remote | ✅ Works | The LiftMaster product page lists the yellow (Security+ 2.0) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT), 2026-12-06 |
 | Chamberlain myQ Smart Garage video keypad | ✅ Works | The Chamberlain product page lists the yellow (Security+ 2.0) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW), 2026-12-06 |
+| LiftMaster 893MAX 3-button visor remote (discontinued) | ✅ Works | No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-07 |
+| Chamberlain 953EV 3-button remote (discontinued) | ✅ Works | No longer made; Chamberlain's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828), 2026-12-07 |
+| LiftMaster 877MAX wireless keypad (discontinued) | ✅ Works | No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-07 |
+| Chamberlain 953ESTD 3-button remote (discontinued) | ✅ Works | No longer made; Chamberlain's chart lists it for yellow only, unlike the similarly numbered 953EV. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828), 2026-12-07 |
+| Konnected GDO blaQ smart controller | ✅ Works | Konnected supports Security+ 2.0 over the wired serial terminal; it notes some openers sold in Australia, New Zealand and Europe lack that terminal. | [support.konnected.io](https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with), 2026-12-07 |
 | HomeLink Compatibility Bridge (HOMELINK RPTRMC) | 🔌 Works with a bridge | If in-car HomeLink cannot be programmed to a Security+ 2.0 opener (yellow button, yellow antenna, made after 2011), Chamberlain sells this bridge to convert the signal. | [chamberlain.com](https://www.chamberlain.com/homelink-compatibility-bridge/p/HOMELINK+RPTRMC), 2026-12-02 |
 
 Part numbers and where to find them: [openerfit.webcytz.com/learn-button-yellow](https://openerfit.webcytz.com/learn-button-yellow)
@@ -188,6 +222,10 @@ Older Security+ generation on 315 MHz. Often looks faded or brown.
 | LiftMaster L979U universal keypad | ✅ Works | The LiftMaster product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-keypad-universal/p/L979U), 2026-12-06 |
 | LiftMaster L993LT 3-button learning remote | ✅ Works | The LiftMaster product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT), 2026-12-06 |
 | Chamberlain myQ Smart Garage video keypad | ✅ Works | The Chamberlain product page lists the purple/brown (Security+, 315 MHz) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW), 2026-12-06 |
+| LiftMaster 893MAX 3-button visor remote (discontinued) | ✅ Works | No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-07 |
+| Chamberlain 953EV 3-button remote (discontinued) | ✅ Works | No longer made; Chamberlain's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828), 2026-12-07 |
+| LiftMaster 877MAX wireless keypad (discontinued) | ✅ Works | No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-07 |
+| Konnected GDO blaQ smart controller | ✅ Works | Konnected identifies this button colour as original Security+ and says the blaQ works with Security+ openers. | [support.konnected.io](https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with), 2026-12-07 |
 
 Part numbers and where to find them: [openerfit.webcytz.com/learn-button-purple](https://openerfit.webcytz.com/learn-button-purple)
 
@@ -214,6 +252,10 @@ Security+ on 390 MHz. Chamberlain's identification page gives 1997–2004; its r
 | LiftMaster L993M 3-button MAX remote | ✅ Works | The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-3-button-remote/p/L993M), 2026-12-06 |
 | LiftMaster L993LT 3-button learning remote | ✅ Works | The LiftMaster product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [liftmaster.com](https://www.liftmaster.com/liftmaster-3-button-security-3-0-learning-remote-control/p/L993LT), 2026-12-06 |
 | Chamberlain myQ Smart Garage video keypad | ✅ Works | The Chamberlain product page lists the red/orange (Security+, 390 MHz) learn-button protocol in this model's specifications. | [chamberlain.com](https://www.chamberlain.com/smart-garage-video-keypad/p/MYQ-K40TXXW), 2026-12-06 |
+| LiftMaster 893MAX 3-button visor remote (discontinued) | ✅ Works | No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-07 |
+| Chamberlain 953EV 3-button remote (discontinued) | ✅ Works | No longer made; Chamberlain's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828), 2026-12-07 |
+| LiftMaster 877MAX wireless keypad (discontinued) | ✅ Works | No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-07 |
+| Konnected GDO blaQ smart controller | ✅ Works | Konnected identifies this button colour as original Security+ and says the blaQ works with Security+ openers. | [support.konnected.io](https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with), 2026-12-07 |
 
 Part numbers and where to find them: [openerfit.webcytz.com/learn-button-red-orange](https://openerfit.webcytz.com/learn-button-red-orange)
 
@@ -228,6 +270,9 @@ Billion Code, not Security+. Original accessories are no longer made, per Chambe
 | LiftMaster 374UT universal remote (discontinued) | ✅ Works | Listed for green, red/orange, purple and yellow; it does not support DIP switches. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944), 2026-12-02 |
 | Chamberlain KLIK2U universal keypad (discontinued) | ✅ Works | Chamberlain's older-keypads list marks it for green as well as red/orange, purple and yellow; it is no longer manufactured. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828), 2026-12-02 |
 | LiftMaster 387LM universal keypad (discontinued) | ✅ Works | LiftMaster's older-keypads list marks it for green as well as red/orange, purple and yellow; it is no longer manufactured. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-02 |
+| LiftMaster 893MAX 3-button visor remote (discontinued) | ✅ Works | No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-07 |
+| Chamberlain 953EV 3-button remote (discontinued) | ✅ Works | No longer made; Chamberlain's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Chamberlain-Remote-Compatibility-1484145517828), 2026-12-07 |
+| LiftMaster 877MAX wireless keypad (discontinued) | ✅ Works | No longer made; LiftMaster's chart lists it for yellow, purple, red/orange and green openers. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/LiftMaster-Remote-Compatibility), 2026-12-07 |
 | Chamberlain CHU62 universal 2-button remote | ❓ Unknown | Conflict: Chamberlain's remote chart lists it for green, but its universal-remote page lists white, yellow, purple and red/orange only. Not published as working. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944), 2026-12-02 |
 | LiftMaster L992U universal 2-button remote | ❓ Unknown | Conflict: LiftMaster's chart lists it for green, but Chamberlain's universal-remote page omits green. Not published as working. | [support.chamberlaingroup.com](https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944), 2026-12-02 |
 | Chamberlain CH363 3-button remote | ❓ Unknown | Chamberlain says the CH363 works with openers made after 1997; green openers are 1993–1997 and green is not among its listed protocols. No explicit statement for green. | [chamberlain.com](https://www.chamberlain.com/3-button-remote/p/CH363), 2026-12-02 |
@@ -243,7 +288,7 @@ Part numbers and where to find them: [openerfit.webcytz.com/learn-button-green](
 |---|---|
 | `opener` | Learn-button colour: `white`, `yellow`, `purple`, `red-orange`, `green` |
 | `accessory` | Product name |
-| `part` | Orderable part number, or `null` when there is nothing to buy |
+| `part` | Part number the site offers a buy link for, or `null` when there is none |
 | `accessory_type` | `remote`, `keypad`, `universal-remote`, `homelink`, `smart-controller` |
 | `status` | `works`, `works-with-bridge`, `unknown`, `does-not-work` |
 | `detail` | One sentence, in our own words, including any caveat |
@@ -262,6 +307,6 @@ If a record is wrong or out of date, open an issue with a link to a manufacturer
 
 ## Licence and disclosure
 
-Data and text are licensed [CC BY 4.0](LICENSE). Product names belong to their owners; this project is not affiliated with Chamberlain Group, LiftMaster, Craftsman, HomeLink or ratgdo.
+Data and text are licensed [CC BY 4.0](LICENSE). Product names belong to their owners; this project is not affiliated with Chamberlain Group, LiftMaster, Craftsman, HomeLink, ratgdo, Konnected or Meross.
 
 This repository contains no affiliate links. The linked site, openerfit.webcytz.com, uses Amazon affiliate links on its "buy" buttons and says so on every page.
