@@ -46,6 +46,35 @@
       "note": "Billion Code, not Security+. Original accessories are no longer made, per Chamberlain. Its identification page gives 1993–1997; its remote charts give 1994–1997."
     }
   },
+  "brands": {
+    "genie-intellicode": {
+      "label": "Genie Intellicode",
+      "technology": "Genie Intellicode rolling code",
+      "frequency": "315 / 390 MHz",
+      "years": "1995–present",
+      "source_url": "https://www.geniecompany.com/universal-two-button-remote/garage-door-opener-control",
+      "verified_on": "2026-12-08",
+      "note": "For Genie openers that use Intellicode. Genie lists a second Intellicode version for 2010–2011, and not every accessory page says which versions it covers, so check your opener manual."
+    },
+    "genie-dip-switch": {
+      "label": "Genie DIP switch",
+      "technology": "9 or 12 DIP switch fixed code",
+      "frequency": "390 MHz",
+      "years": "1993–1995",
+      "source_url": "https://store.geniecompany.com/pages/universal-wireless-wall-console-compatibility-chart",
+      "verified_on": "2026-12-08",
+      "note": "For older Genie openers and receivers that are set with a row of 9 or 12 small switches. Several accessories listed here are discontinued."
+    },
+    "guardian": {
+      "label": "Guardian",
+      "technology": "Fixed learn code",
+      "frequency": "303 MHz",
+      "years": "not stated",
+      "source_url": "https://www.geniecompany.com/universal-two-button-remote/garage-door-opener-control",
+      "verified_on": "2026-12-08",
+      "note": "For Guardian openers on 303 MHz. Check the frequency on your existing remote or opener label before buying."
+    }
+  },
   "records": [
     {
       "opener": "white",
@@ -1086,6 +1115,316 @@
       "detail": "Not plug-and-play: Meross describes soldering wires to a door remote or wall control, which it then triggers; a sensor kit is also needed and some wall controls are not compatible.",
       "source_url": "https://www.meross.com/en-gc/FAQ/787.html",
       "verified_on": "2026-12-07"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "Genie G1T-BX 1-button remote",
+      "part": "G1T-BX",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Genie states it is compatible with all Genie openers made since 1995 (Intellicode).",
+      "source_url": "https://store.geniecompany.com/pages/what-is-the-difference-between-genie-garage-door-opener-remotes",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "Genie G3T-R 3-button remote",
+      "part": "G3T-R",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Genie says it runs up to 3 openers made 1997 or later, or up to 2 openers made from 1995.",
+      "source_url": "https://store.geniecompany.com/blogs/genie-blog/garage-door-opener-remotes-a-buyer-s-guide-to-genie-remotes",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "Genie GM3T-R GenieMaster 3-button remote",
+      "part": "GM3T-R",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Genie says it works with nearly all Genie openers, including Intellicode models; not every model is guaranteed.",
+      "source_url": "https://store.geniecompany.com/pages/what-is-the-difference-between-genie-garage-door-opener-remotes",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "Genie 2-button universal remote",
+      "part": null,
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Genie lists Intellicode I (1995 on) and Intellicode II (2010–2011) as supported.",
+      "source_url": "https://www.geniecompany.com/universal-two-button-remote/garage-door-opener-control",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "Chamberlain CHU62 universal 2-button remote",
+      "part": "CHU62",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "The product specifications list Genie IntelliCode on 315 and 390 MHz.",
+      "source_url": "https://www.chamberlain.com/universal-remote/p/CHU62",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "LiftMaster L992U universal 2-button remote",
+      "part": "L992U",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Chamberlain Group lists Genie 315/390 MHz Intellicode for its current universal remotes and keypads.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "Chamberlain CHU48 universal keypad",
+      "part": "CHU48",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The product specifications list Genie IntelliCode on 315 and 390 MHz.",
+      "source_url": "https://www.chamberlain.com/universal-keypad/p/CHU48",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "LiftMaster L979U universal keypad",
+      "part": "L979U",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The product specifications list Genie IntelliCode on 315 and 390 MHz.",
+      "source_url": "https://www.liftmaster.com/liftmaster-keypad-universal/p/L979U",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "LiftMaster 380UT universal remote (discontinued)",
+      "part": "380UT",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Chamberlain Group lists Genie Intellicode for this discontinued remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "LiftMaster 374UT universal remote (discontinued)",
+      "part": "374UT",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Chamberlain Group lists Genie Intellicode for this discontinued remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "LiftMaster 387LM universal keypad (discontinued)",
+      "part": null,
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Chamberlain Group lists Genie Intellicode for this discontinued keypad.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-intellicode",
+      "accessory": "Konnected GDO blaQ smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "does-not-work",
+      "detail": "Konnected says the blaQ only works with Security+ and Security+ 2.0 openers.",
+      "source_url": "https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-dip-switch",
+      "accessory": "Genie GM3T-R GenieMaster 3-button remote",
+      "part": "GM3T-R",
+      "accessory_type": "remote",
+      "status": "works",
+      "detail": "Genie says it works with 9 and 12 DIP switch models; its guide covers openers since 1993 that have safety sensors.",
+      "source_url": "https://store.geniecompany.com/pages/what-is-the-difference-between-genie-garage-door-opener-remotes",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-dip-switch",
+      "accessory": "LiftMaster 380UT universal remote (discontinued)",
+      "part": "380UT",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Chamberlain Group lists Genie 9 and 12 DIP switch systems for this discontinued remote.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-dip-switch",
+      "accessory": "LiftMaster 387LM universal keypad (discontinued)",
+      "part": null,
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Chamberlain Group lists Genie 9 and 12 DIP switch systems for this discontinued keypad.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-dip-switch",
+      "accessory": "Chamberlain KLIK2U universal keypad (discontinued)",
+      "part": null,
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "Chamberlain Group lists Genie 9 and 12 DIP switch systems for this discontinued keypad.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-dip-switch",
+      "accessory": "LiftMaster 374UT universal remote (discontinued)",
+      "part": "374UT",
+      "accessory_type": "universal-remote",
+      "status": "does-not-work",
+      "detail": "Chamberlain Group states that the MC100 and 374UT do not support DIP switches.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-dip-switch",
+      "accessory": "Chamberlain CHU62 universal 2-button remote",
+      "part": "CHU62",
+      "accessory_type": "universal-remote",
+      "status": "unknown",
+      "detail": "The Chamberlain Group list for current universal remotes names Genie Intellicode but says nothing about DIP switch systems.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "genie-dip-switch",
+      "accessory": "Konnected GDO blaQ smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "does-not-work",
+      "detail": "Konnected says the blaQ only works with Security+ and Security+ 2.0 openers.",
+      "source_url": "https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "guardian",
+      "accessory": "Chamberlain CHU62 universal 2-button remote",
+      "part": "CHU62",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "The product specifications list Guardian on 303 MHz.",
+      "source_url": "https://www.chamberlain.com/universal-remote/p/CHU62",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "guardian",
+      "accessory": "LiftMaster L992U universal 2-button remote",
+      "part": "L992U",
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Chamberlain Group lists Guardian on 303 MHz for its current universal remotes and keypads.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "guardian",
+      "accessory": "Chamberlain CHU48 universal keypad",
+      "part": "CHU48",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The product specifications list Guardian on 303 MHz.",
+      "source_url": "https://www.chamberlain.com/universal-keypad/p/CHU48",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "guardian",
+      "accessory": "LiftMaster L979U universal keypad",
+      "part": "L979U",
+      "accessory_type": "keypad",
+      "status": "works",
+      "detail": "The product specifications list Guardian on 303 MHz.",
+      "source_url": "https://www.liftmaster.com/liftmaster-keypad-universal/p/L979U",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "guardian",
+      "accessory": "Genie 2-button universal remote",
+      "part": null,
+      "accessory_type": "universal-remote",
+      "status": "unknown",
+      "detail": "Genie lists Guardian 303 MHz as supported, but the same page also says the remote is not compatible with fixed code products.",
+      "source_url": "https://www.geniecompany.com/universal-two-button-remote/garage-door-opener-control",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "guardian",
+      "accessory": "LiftMaster 380UT universal remote (discontinued)",
+      "part": "380UT",
+      "accessory_type": "universal-remote",
+      "status": "unknown",
+      "detail": "Chamberlain Group names Guardian only for the KLIK5U in this product group, not for the 380UT.",
+      "source_url": "https://support.chamberlaingroup.com/s/article/Currently-supported-Chamberlain-and-LiftMaster-universal-remotes-1484145641944",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "guardian",
+      "accessory": "Konnected GDO blaQ smart controller",
+      "part": null,
+      "accessory_type": "smart-controller",
+      "status": "does-not-work",
+      "detail": "Konnected says the blaQ only works with Security+ and Security+ 2.0 openers.",
+      "source_url": "https://support.konnected.io/what-garage-doors-does-your-garage-door-opener-work-with",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "yellow",
+      "accessory": "Genie 2-button universal remote",
+      "part": null,
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Genie lists yellow learn button Security+ 2.0 openers (2011 on, 390 MHz).",
+      "source_url": "https://www.geniecompany.com/universal-two-button-remote/garage-door-opener-control",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "purple",
+      "accessory": "Genie 2-button universal remote",
+      "part": null,
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Genie lists purple learn button Security+ openers (2006–2014, 315 MHz).",
+      "source_url": "https://www.geniecompany.com/universal-two-button-remote/garage-door-opener-control",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "red-orange",
+      "accessory": "Genie 2-button universal remote",
+      "part": null,
+      "accessory_type": "universal-remote",
+      "status": "works",
+      "detail": "Genie lists orange/red learn button Security+ openers (1996–2005, 390 MHz).",
+      "source_url": "https://www.geniecompany.com/universal-two-button-remote/garage-door-opener-control",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "green",
+      "accessory": "Genie 2-button universal remote",
+      "part": null,
+      "accessory_type": "universal-remote",
+      "status": "unknown",
+      "detail": "Genie lists green learn button Billion Code openers, but the same page also says the remote is not compatible with fixed code products.",
+      "source_url": "https://www.geniecompany.com/universal-two-button-remote/garage-door-opener-control",
+      "verified_on": "2026-12-08"
+    },
+    {
+      "opener": "white",
+      "accessory": "Genie 2-button universal remote",
+      "part": null,
+      "accessory_type": "universal-remote",
+      "status": "does-not-work",
+      "detail": "Genie says the remote will not work on rolling code specifications it does not list, and Security+ 3.0 is not listed.",
+      "source_url": "https://www.geniecompany.com/universal-two-button-remote/garage-door-opener-control",
+      "verified_on": "2026-12-08"
     }
   ]
 }
